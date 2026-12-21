@@ -327,3 +327,24 @@ img.vfill{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero picture{display:contents}
 @media(max-width:760px){.hero .bg{object-position:center 18%;height:108%}}
 @media(max-width:760px){.hero{background:#2A1222}.hero .bg{height:100svh;object-position:center 16%}}
+
+/* v5 mobile fit: film strips blowout, tap targets, menu, sticky cover */
+@media(max-width:760px){
+ .film{grid-template-columns:minmax(0,1fr)}.film>*{min-width:0}
+ .strips{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}.strip{min-width:0}
+ .tile{padding:22px 16px;min-height:300px}.tile h3{font-size:clamp(21px,6vw,26px);overflow-wrap:break-word}
+ .tile .bigprice{font-size:42px}.tile .k{letter-spacing:.16em}
+ .menu{height:100dvh}
+ footer{padding-bottom:120px}
+ footer .col a{display:flex;align-items:center;min-height:44px;line-height:1.5}
+ .ed a{display:inline-flex;align-items:center;min-height:48px}
+ .panel .row a,.acc .body a,p a{display:inline-block;padding-block:12px;margin-block:-12px}
+ .cat .back{position:static;opacity:1;transform:none;margin-top:14px}
+ .cat:hover .face{opacity:1;transform:none}
+ .mask{padding-bottom:.3em;margin-bottom:-.3em}
+ .prow{gap:14px}.prow .amt{font-size:24px}
+ .hero .ctas .btn{flex:1 1 100%;justify-content:center}
+ .minirow .mini{flex:1 1 100%}
+ header{padding:14px var(--gut)}
+ .ig a{padding:12px;font-size:17px}
+}
